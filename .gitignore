@@ -1,0 +1,8 @@
+*.log
+temp/
+venv/
+__pycache__/
+navodila.txt
+*.pdf
+*.pptx
+Slike/
